@@ -1,3 +1,5 @@
+pangleglobal.com, 5038128, DIRECT
+pubmatic.com, 161490, RESELLER, 5d62403b186f2ace
 inmobi.com, c53db87e24ac4bb09b11f28c0bea4e6d, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
 thunder-monetize.com, 3905806597, RESELLER
